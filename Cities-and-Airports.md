@@ -1,4 +1,5 @@
 The file largeAirports.json contains cities which has large airports.
+
 The file mediumAirports.json contains information about cities with medium size airports. 
 
 Obviously, there might be the same city which has some large and some medium size airports.
